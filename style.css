@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color:aqua; 
+  margin: 0;
+  padding: 20px;
+}
+
+
+/* Judul */
+h1 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+/* Deskripsi */
+p {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Container utama */
+.tour-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+/* Efek hover halus */
+.tour-container:hover {
+  transform: translateY(-4px);
+}
+
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  text-align: center;
+  background-color:white;
+  color: white;
+}
